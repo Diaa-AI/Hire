@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HireFlow | Recruitment Platform</title>
+    <link rel="stylesheet" href="css/landing.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="assets/vendor/lucide.min.js"></script>
+</head>
+<body>
+<!-- NAVBAR -->
+<header class="navbar">
+    <a href="#" class="logo" >
+        <span class="logo-icon">H</span>
+        HireFlow<span class="logo-dot">.</span>
+    </a>
+
+    <nav class="nav-links">
+        <a href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
+        <a href="#offers" data-en="Job Offers" data-ar="الوظائف">Job Offers</a>
+        <a href="#how" data-en="How It Works" data-ar="كيف نعمل">How It Works</a>
+        <a href="#contact" data-en="Contact" data-ar="تواصل معنا">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+        <a class="btn btn-outline" href="login.html"><span data-en="Sign in" data-ar="تسجيل الدخول">Sign in</span></a>
+        <button class="icon-btn" onclick="toggleLanguage()" id="langBtn">AR</button>
+        <button class="icon-btn" onclick="toggleTheme()" id="themeBtn">
+            <i data-lucide="moon"></i>
+        </button>
+       <a class="btn btn-primary btn-large" href="register.html">
+    <span data-en="Join as a Broker" data-ar="انضم كوسيط">
+        Join as a Broker
+    </span>
+    <i data-lucide="arrow-up-right"></i>
+</a>
+    </div>
+</header>
+
+<!-- PUBLIC HOME -->
+<main id="homePage">
+
+    <section class="hero section" id="home">
+        <div class="hero-content">
+            <span class="eyebrow">
+                <span class="live-dot"></span>
+                Recruitment & Referral Platform
+            </span>
+
+            <h1 data-en="Your Network.<br>Your Opportunity.<br><span>Your Reward.</span>"
+                data-ar="علاقاتك فرصتك.<br>رشّح أصحابك.<br><span>واكسب مكافأتك.</span>">
+                Your Network.<br>Your Opportunity.<br><span>Your Reward.</span>
+            </h1>
+
+            <p data-en="Connect talented people with great career opportunities. Refer candidates, track their journey, and earn rewards."
+               data-ar="اربط الأشخاص المميزين بفرص عمل رائعة. رشّح أصحابك، تابع رحلتهم، واحصل على مكافأتك.">
+                Connect talented people with great career opportunities.
+                Refer candidates, track their journey, and earn rewards.
+            </p>
+
+            <div class="hero-buttons">
+                <a class="btn btn-primary btn-large" href="register.html">
+                    <span data-en="Join as a Broker" data-ar="انضم كسمسار">Join as a Broker</span>
+                    <i data-lucide="arrow-up-right"></i>
+                </a>
+                <a href="#offers" class="btn btn-outline btn-large" data-en="Explore Jobs" data-ar="اكتشف الوظائف">Explore Jobs</a>
+            </div>
+
+            <div class="hero-stats">
+                <div><strong>500+</strong><span data-en="Candidates" data-ar="مرشح">Candidates</span></div>
+                <div><strong>50+</strong><span data-en="Job Offers" data-ar="وظيفة">Job Offers</span></div>
+                <div><strong>100+</strong><span data-en="Referrers" data-ar="سمسار">Referrers</span></div>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="visual-card visual-main">
+                <div class="visual-top">
+                    <span class="status-dot"></span>
+                    <span>Referral Dashboard</span>
+                    <i data-lucide="more-horizontal"></i>
+                </div>
+                <div class="visual-number">EGP 3,000</div>
+                <p>Expected Earnings</p>
+                <div class="visual-progress">
+                    <span></span>
+                </div>
+                <div class="visual-bottom">
+                    <span>8 Successful Referrals</span>
+                    <i data-lucide="trending-up"></i>
+                </div>
+            </div>
+
+            <div class="floating-card float-one">
+                <i data-lucide="check-circle"></i>
+                <div><strong>Candidate Hired!</strong><small>Training completed</small></div>
+            </div>
+
+            <div class="floating-card float-two">
+                <i data-lucide="wallet"></i>
+                <div><strong>Reward unlocked</strong><small>Commission earned</small></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OFFERS -->
+    <section class="section offers-section" id="offers">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">CAREER OPPORTUNITIES</span>
+                <h2 data-en="Explore Our Job Offers" data-ar="اكتشف الوظائف المتاحة">Explore Our Job Offers</h2>
+                <p data-en="Find the right opportunity for you or someone you know."
+                   data-ar="اعثر على الفرصة المناسبة لك أو لشخص تعرفه.">
+                    Find the right opportunity for you or someone you know.
+                </p>
+            </div>
+            <span class="offer-count">02 OPEN POSITIONS</span>
+        </div>
+
+        <div class="offers-grid" id="offersGrid"></div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section how-section" id="how">
+        <div class="section-heading centered">
+            <span class="eyebrow">SIMPLE PROCESS</span>
+            <h2 data-en="How HireFlow Works" data-ar="كيف يعمل HireFlow">How HireFlow Works</h2>
+            <p data-en="Four simple steps to turn connections into opportunities."
+               data-ar="أربع خطوات بسيطة لتحويل علاقاتك إلى فرص ومكافآت.">
+                Four simple steps to turn connections into opportunities.
+            </p>
+        </div>
+
+        <div class="steps-grid">
+            <div class="step-card">
+                <span class="step-number">01</span>
+                <i data-lucide="user-plus"></i>
+                <h3 data-en="Join Us" data-ar="انضم إلينا">Join Us</h3>
+                <p data-en="Create your broker account and get started."
+                   data-ar="أنشئ حسابك كسمسار وابدأ رحلتك.">Create your broker account and get started.</p>
+            </div>
+
+            <div class="step-card">
+                <span class="step-number">02</span>
+                <i data-lucide="users"></i>
+                <h3 data-en="Refer Friends" data-ar="رشّح أصحابك">Refer Friends</h3>
+                <p data-en="Submit people you know through our application form."
+                   data-ar="رشّح الأشخاص المناسبين من خلال نموذج التقديم.">Submit people you know through our application form.</p>
+            </div>
+
+            <div class="step-card">
+                <span class="step-number">03</span>
+                <i data-lucide="activity"></i>
+                <h3 data-en="Track Progress" data-ar="تابع التقدم">Track Progress</h3>
+                <p data-en="Follow interviews, acceptance and training."
+                   data-ar="تابع المقابلات والقبول والتدريب.">Follow interviews, acceptance and training.</p>
+            </div>
+
+            <div class="step-card">
+                <span class="step-number">04</span>
+                <i data-lucide="gift"></i>
+                <h3 data-en="Get Rewarded" data-ar="احصل على مكافأتك">Get Rewarded</h3>
+                <p data-en="Receive your fixed commission after training completion."
+                   data-ar="احصل على عمولتك الثابتة بعد إتمام التدريب.">Receive your fixed commission after training completion.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section section">
+        <div>
+            <span class="eyebrow">YOUR NEXT OPPORTUNITY</span>
+            <h2 data-en="Good people know good people." data-ar="الأشخاص المميزون يعرفون أشخاصًا مميزين.">Good people know good people.</h2>
+            <p data-en="Start referring today and make every connection count."
+               data-ar="ابدأ الترشيح اليوم واجعل كل علاقة فرصة جديدة.">
+                Start referring today and make every connection count.
+            </p>
+        </div>
+        <button class="btn btn-light btn-large" onclick="location.href='login.html'">
+            <span data-en="Get Started" data-ar="ابدأ الآن">Get Started</span>
+            <i data-lucide="arrow-right"></i>
+        </button>
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer" id="contact">
+    <div class="footer-brand">
+        <a href="#" class="logo"><span class="logo-icon">H</span> HireFlow.</a>
+        <p>Connecting people with opportunities.</p>
+    </div>
+    <div class="footer-contact">
+        <span>Need help?</span>
+        <a href="https://wa.me/" target="_blank" rel="noopener">Contact us on WhatsApp ↗</a>
+    </div>
+    <p class="copyright">© 2026 HireFlow. All rights reserved.</p>
+</footer>
+
+
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/services.js"></script>
+<script src="js/landing.js"></script>
+</body>
+</html>

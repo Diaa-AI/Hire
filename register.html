@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create Broker Account · HireFlow</title>
+  <link rel="stylesheet" href="css/landing.css"><link rel="stylesheet" href="css/auth-extra.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar"><a href="index.html" class="logo"><span class="logo-icon">H</span>HireFlow<span class="logo-dot">.</span></a><div class="nav-actions"><a class="btn btn-outline" href="login.html">Sign in</a></div></header>
+  <div class="auth-container"><form class="auth-card" id="reg-form" novalidate>
+    <a href="index.html" class="logo"><span class="logo-icon">H</span> HireFlow<span class="logo-dot">.</span></a>
+    <span class="eyebrow">BECOME A BROKER</span>
+    <h2>Create your account</h2>
+    <p>After registration you get a broker ID for your referrals.</p>
+    <div id="reg-msg" class="alert hidden" role="status"></div>
+    <label for="name">Full name</label><input id="name" maxlength="120" autocomplete="name" required>
+    <label for="email">Email address</label><input id="email" type="email" autocomplete="email" required>
+    <label for="phone">Phone (optional)</label><input id="phone" type="tel" autocomplete="tel">
+    <label for="password">Password</label><input id="password" type="password" minlength="6" autocomplete="new-password" required>
+    <label class="check" style="display:flex;gap:8px;align-items:flex-start;font-weight:500"><input id="consent" type="checkbox" style="width:auto;margin-top:3px"> I agree to the terms and privacy notice.</label>
+    <button class="btn btn-primary full-width" type="submit">Create broker account</button>
+    <p class="auth-note">Already registered? <a href="login.html" style="color:var(--primary);font-weight:700">Sign in</a></p>
+  </form></div>
+  <script src="js/config.js"></script><script src="js/data.js"></script><script src="js/services.js"></script>
+  <script>
+  const g=id=>document.getElementById(id);const f=document.getElementById('reg-form'),m=document.getElementById('reg-msg');
+  const say=(t,c)=>{m.className='alert '+c;m.textContent=t;};
+  f.addEventListener('submit',async e=>{e.preventDefault();
+    if(!g('consent').checked) return say('Please accept the terms to continue.','error');
+    try{const b=await Services.registerBroker({name:g('name').value,email:g('email').value,phone:g('phone').value,password:g('password').value});
+      say('Account created. Your broker ID is '+b.id+'. You can sign in now.','info');f.reset();}
+    catch(err){say(err.message,'error');}});
+  </script>
+</body></html>

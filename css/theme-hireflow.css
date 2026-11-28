@@ -1,0 +1,90 @@
+/* v4: HireFlow-style theme (matches reference landing page: flat white navbar, #3269e8, crisp 1px borders, 18px cards, 11px buttons) */
+:root {
+  --primary: #3269e8; --primary-dark: #2454c8; --primary-soft: #eaf0ff;
+  --green: #0c9b72; --green-soft: rgba(19,185,138,.12);
+  --orange: #d99022; --red: #dc5252;
+  --gray-50: #f8f9fc; --gray-100: #f0f3f9; --gray-200: #e5e9f1; --gray-300: #d6dce8;
+  --gray-500: #758198; --gray-600: #5a667c; --gray-700: #34415a; --gray-900: #17233b;
+  --radius: 18px;
+  --shadow: 0 12px 35px rgba(25,48,90,.07);
+  --shadow-lg: 0 20px 50px rgba(27,56,110,.18);
+  --font: 'Inter', 'Cairo', -apple-system, 'Segoe UI', sans-serif;
+}
+body { background: #f5f7fb; color: var(--gray-900); font-size: 13.5px; }
+h1,h2,h3 { letter-spacing: -.02em; }
+.card { border: 1px solid var(--gray-200); box-shadow: none; transition: transform .3s, box-shadow .3s, border-color .3s; }
+.card:hover { box-shadow: var(--shadow); }
+.card-head, .toolbar, .pager { border-color: var(--gray-200); }
+.card-head h3 { font-size: 15px; font-weight: 700; }
+
+/* Navbar: flat, full width, white, bottom border */
+.topnav { padding: 0; background: #fff; border-bottom: 1px solid var(--gray-200); }
+.topnav-in { max-width: none; margin: 0; border-radius: 0; box-shadow: none; background: #fff; backdrop-filter: none; height: 76px; padding: 0 7%; gap: 20px; }
+.topnav .brand { font-size: 21px; font-weight: 800; letter-spacing: -.7px; }
+.topnav .brand::after { content: "."; color: var(--primary); margin-left: -9px; }
+.brand-logo { background: var(--primary); border-radius: 10px; width: 34px; height: 34px; }
+.pills { margin-left: 24px; gap: 4px; }
+.pill { border-radius: 10px; font-size: 12.5px; font-weight: 600; color: var(--gray-500); padding: 9px 13px; }
+.pill:hover { background: transparent; color: var(--primary); }
+.pill.active { background: var(--primary-soft); color: var(--primary); }
+.topnav-layout .avatar, .avatar { background: var(--primary); }
+.topnav-layout .main { max-width: 1480px; }
+.content { padding: 34px 28px; }
+
+/* Buttons: 11px radius, bold, lift on hover */
+.btn { border-radius: 11px; padding: 11px 19px; font-weight: 700; font-size: 13px; box-shadow: none; }
+.btn:hover { box-shadow: none; transform: translateY(-2px); }
+.btn.secondary { background: #fff; color: var(--gray-900); border-color: var(--gray-200); }
+.btn.secondary:hover { border-color: var(--primary); color: var(--primary); background: #fff; }
+.btn.sm { padding: 7px 12px; }
+.icon-btn { border: 1px solid var(--gray-200); border-radius: 11px; background: #fff; }
+.icon-btn:hover { border-color: var(--primary); background: #fff; }
+
+/* Inputs */
+.input, select.input, textarea.input { border-radius: 11px; border: 1px solid var(--gray-200); background: #fff; }
+.input:focus { box-shadow: 0 0 0 3px var(--primary-soft); }
+.field label { font-size: 12px; font-weight: 700; }
+
+/* Tables */
+.table th { font-size: 10px; letter-spacing: 1.5px; font-weight: 800; color: var(--gray-500); background: var(--gray-50); border-bottom: 1px solid var(--gray-200); }
+.table td { border-bottom: 1px solid var(--gray-200); }
+.table tbody tr:hover { background: var(--gray-50); }
+.badge { font-size: 10.5px; font-weight: 700; padding: 6px 11px; }
+.badge.blue { background: var(--primary-soft); color: var(--primary); }
+.badge.green { background: rgba(19,185,138,.12); color: var(--green); }
+.badge.red { background: rgba(220,82,82,.12); color: var(--red); }
+.badge.orange { background: rgba(217,144,34,.14); color: #b87413; }
+
+/* Stat cards echo the offer/visual cards */
+.stat { padding: 22px; border-radius: var(--radius); }
+.stat:hover { transform: translateY(-5px); border-color: var(--primary); box-shadow: var(--shadow); }
+.stat .ico { width: 48px; height: 48px; border-radius: 14px; }
+.stat .val { font-size: 26px; font-weight: 800; letter-spacing: -.5px; }
+.stat .lbl { font-size: 11.5px; color: var(--gray-500); }
+.page-head h2 { font-size: clamp(24px, 3vw, 32px); letter-spacing: -1px; font-weight: 800; }
+.page-head h2::before { content: ""; }
+.page-head p { font-size: 13px; }
+.pager button { border-radius: 11px; }
+.modal { border-radius: 22px; }
+.modal-back { background: rgba(23,35,59,.4); }
+.toast { border-radius: 13px; box-shadow: 0 12px 35px rgba(0,0,0,.1); }
+.stepper .dot { border-width: 2px; }
+
+/* Login: light blue gradient hero with white card, like the reference hero visual */
+.login-page { background: #fff; }
+.login-hero { background: linear-gradient(140deg, #dce8ff, #eff4ff); color: var(--gray-900); position: relative; overflow: hidden; }
+.login-hero h2 { font-size: clamp(32px, 3.6vw, 46px); letter-spacing: -1.8px; font-weight: 800; line-height: 1.12; }
+.login-hero p, .hero-points li { color: var(--gray-600); }
+.login-hero .hero-points .icon { color: var(--green); }
+.login-hero * { color: inherit; }
+.login-hero h2 { color: var(--gray-900); }
+.hero-points li { background: #fff; border-radius: 13px; padding: 13px 16px; box-shadow: 0 12px 35px rgba(0,0,0,.06); font-size: 12.5px; font-weight: 600; width: fit-content; animation: float 4s ease-in-out infinite; }
+.hero-points li:nth-child(even) { animation-direction: reverse; margin-left: 30px; }
+@keyframes float { 50% { transform: translateY(-8px); } }
+.login-box h1 { font-size: 28px; font-weight: 800; letter-spacing: -1px; }
+.demo-box { background: var(--gray-50); border-color: var(--gray-200); }
+@media (max-width: 900px) {
+  .topnav-in { padding: 0 16px; height: 64px; }
+  .pills { border-radius: 14px; border: 1px solid var(--gray-200); top: 70px; }
+  .content { padding: 20px 16px; }
+}
